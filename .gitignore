@@ -1,0 +1,23 @@
+# .NET / Windows
+**/bin/
+**/obj/
+.vs/
+*.user
+*.suo
+*.pdb
+dist/windows/
+dist/*.exe
+
+# Android / Gradle
+.gradle/
+**/build/
+local.properties
+.idea/
+*.apk
+*.aab
+captures/
+
+# OS
+Thumbs.db
+desktop.ini
+.DS_Store
