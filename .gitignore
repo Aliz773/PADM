@@ -13,8 +13,12 @@ dist/*.exe
 **/build/
 local.properties
 .idea/
+.kotlin/
 *.apk
 *.aab
+*.jks
+*.keystore
+keystore.properties
 captures/
 
 # OS
