@@ -1,13 +1,3 @@
-# .NET / Windows
-**/bin/
-**/obj/
-.vs/
-*.user
-*.suo
-*.pdb
-dist/windows/
-dist/*.exe
-
 # Android / Gradle
 .gradle/
 **/build/
